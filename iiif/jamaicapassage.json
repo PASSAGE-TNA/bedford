@@ -169,10 +169,8 @@
             }
           ]
         }
-      ]
-    } 
-  ],
-   "annotations": [
+      ],
+      "annotations": [
         {
           "id": "https://passage-tna.github.io/bedford/canvas/2/page/1",
           "type": "AnnotationPage",
